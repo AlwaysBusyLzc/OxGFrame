@@ -30,8 +30,61 @@
       "dependencies": {},
       "hash": "7dbce4b94bd7f92c33de382439f662a0731a1db9"
     },
+    "com.michaelo.oxgframe": {
+      "version": "https://github.com/michael811125/OxGFrame.git?path=Assets/OxGFrame",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {
+        "com.unity.scriptablebuildpipeline": "1.21.25",
+        "com.code-philosophy.hybridclr": "https://github.com/focus-creative-games/hybridclr_unity.git",
+        "com.cysharp.unitask": "https://github.com/Cysharp/UniTask.git?path=src/UniTask/Assets/Plugins/UniTask",
+        "com.domybest.lwmybox": "https://github.com/michael811125/LWMyBox.git",
+        "com.michaelo.oxgkit.loggingsystem": "https://github.com/michael811125/OxGKit.git?path=Assets/OxGKit/LoggingSystem/Scripts",
+        "com.michaelo.oxgkit.saversystem": "https://github.com/michael811125/OxGKit.git?path=Assets/OxGKit/SaverSystem/Scripts",
+        "com.michaelo.oxgkit.timesystem": "https://github.com/michael811125/OxGKit.git?path=Assets/OxGKit/TimeSystem/Scripts",
+        "com.michaelo.oxgkit.utilities": "https://github.com/michael811125/OxGKit.git?path=Assets/OxGKit/Utilities/Scripts"
+      },
+      "hash": "1adfa635fa044ade4542011c9c68eeea4e0e837e"
+    },
+    "com.michaelo.oxgkit.actionsystem": {
+      "version": "https://github.com/michael811125/OxGKit.git?path=Assets/OxGKit/ActionSystem/Scripts",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {
+        "com.cysharp.unitask": "https://github.com/Cysharp/UniTask.git?path=src/UniTask/Assets/Plugins/UniTask",
+        "com.michaelo.oxgkit.loggingsystem": "https://github.com/michael811125/OxGKit.git?path=Assets/OxGKit/LoggingSystem/Scripts"
+      },
+      "hash": "2baf27c412c1a603752489dab554db352c39bd37"
+    },
     "com.michaelo.oxgkit.buttonsystem": {
       "version": "https://github.com/michael811125/OxGKit.git?path=Assets/OxGKit/ButtonSystem/Scripts",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {},
+      "hash": "2baf27c412c1a603752489dab554db352c39bd37"
+    },
+    "com.michaelo.oxgkit.infinitescrollview": {
+      "version": "https://github.com/michael811125/OxGKit.git?path=Assets/OxGKit/InfiniteScrollView/Scripts",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {
+        "com.cysharp.unitask": "https://github.com/Cysharp/UniTask.git?path=src/UniTask/Assets/Plugins/UniTask",
+        "com.michaelo.oxgkit.loggingsystem": "https://github.com/michael811125/OxGKit.git?path=Assets/OxGKit/LoggingSystem/Scripts"
+      },
+      "hash": "2baf27c412c1a603752489dab554db352c39bd37"
+    },
+    "com.michaelo.oxgkit.inputsystem": {
+      "version": "https://github.com/michael811125/OxGKit.git?path=Assets/OxGKit/InputSystem/Scripts",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {
+        "com.unity.inputsystem": "1.11.2",
+        "com.michaelo.oxgkit.loggingsystem": "https://github.com/michael811125/OxGKit.git?path=Assets/OxGKit/LoggingSystem/Scripts"
+      },
+      "hash": "2baf27c412c1a603752489dab554db352c39bd37"
+    },
+    "com.michaelo.oxgkit.localizationsystem": {
+      "version": "https://github.com/michael811125/OxGKit.git?path=Assets/OxGKit/LocalizationSystem/Scripts",
       "depth": 0,
       "source": "git",
       "dependencies": {},
@@ -46,8 +99,35 @@
       },
       "hash": "2baf27c412c1a603752489dab554db352c39bd37"
     },
+    "com.michaelo.oxgkit.noticesystem": {
+      "version": "https://github.com/michael811125/OxGKit.git?path=Assets/OxGKit/NoticeSystem/Scripts",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {
+        "com.michaelo.oxgkit.loggingsystem": "https://github.com/michael811125/OxGKit.git?path=Assets/OxGKit/LoggingSystem/Scripts"
+      },
+      "hash": "2baf27c412c1a603752489dab554db352c39bd37"
+    },
+    "com.michaelo.oxgkit.poolsystem": {
+      "version": "https://github.com/michael811125/OxGKit.git?path=Assets/OxGKit/PoolSystem/Scripts",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {
+        "com.cysharp.unitask": "https://github.com/Cysharp/UniTask.git?path=src/UniTask/Assets/Plugins/UniTask",
+        "com.domybest.lwmybox": "https://github.com/michael811125/LWMyBox.git",
+        "com.michaelo.oxgkit.loggingsystem": "https://github.com/michael811125/OxGKit.git?path=Assets/OxGKit/LoggingSystem/Scripts"
+      },
+      "hash": "2baf27c412c1a603752489dab554db352c39bd37"
+    },
     "com.michaelo.oxgkit.saversystem": {
       "version": "https://github.com/michael811125/OxGKit.git?path=Assets/OxGKit/SaverSystem/Scripts",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {},
+      "hash": "2baf27c412c1a603752489dab554db352c39bd37"
+    },
+    "com.michaelo.oxgkit.singletonsystem": {
+      "version": "https://github.com/michael811125/OxGKit.git?path=Assets/OxGKit/SingletonSystem/Scripts",
       "depth": 0,
       "source": "git",
       "dependencies": {},
@@ -60,6 +140,16 @@
       "dependencies": {
         "com.cysharp.unitask": "https://github.com/Cysharp/UniTask.git?path=src/UniTask/Assets/Plugins/UniTask",
         "com.michaelo.oxgkit.loggingsystem": "https://github.com/michael811125/OxGKit.git?path=Assets/OxGKit/LoggingSystem/Scripts"
+      },
+      "hash": "2baf27c412c1a603752489dab554db352c39bd37"
+    },
+    "com.michaelo.oxgkit.tweensystem": {
+      "version": "https://github.com/michael811125/OxGKit.git?path=Assets/OxGKit/TweenSystem/Scripts",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {
+        "com.domybest.lwmybox": "https://github.com/michael811125/LWMyBox.git",
+        "com.michaelo.oxgkit.timesystem": "https://github.com/michael811125/OxGKit.git?path=Assets/OxGKit/TimeSystem/Scripts"
       },
       "hash": "2baf27c412c1a603752489dab554db352c39bd37"
     },
